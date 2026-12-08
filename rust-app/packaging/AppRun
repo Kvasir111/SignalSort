@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+rust_appdir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$rust_appdir/usr/bin/signalsort" "$@"

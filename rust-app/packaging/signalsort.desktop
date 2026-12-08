@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SignalSort
+Comment=Match and rename movies and TV episodes
+Exec=signalsort
+Icon=signalsort
+Terminal=false
+Categories=AudioVideo;Utility;
+StartupNotify=true
+StartupWMClass=org.localtools.SignalSort
