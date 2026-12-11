@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <rect width="256" height="256" rx="52" fill="#19232f"/>
-  <path d="M52 57h91l55 55v87H52z" fill="#2563eb"/>
-  <path d="M143 57v55h55" fill="#8bbcff"/>
-  <path d="M77 148h91m-25-25 25 25-25 25" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">SignalSort — Match Frame</title>
+  <desc id="desc">A green film frame with a checkmark, representing media matched and ready.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="44" y="58" width="168" height="144" rx="22" fill="url(#green)"/>
+  <rect x="68" y="76" width="120" height="108" rx="8" fill="#112B1B"/>
+  <g fill="#112B1B">
+    <rect x="51" y="80" width="10" height="18" rx="3"/><rect x="51" y="119" width="10" height="18" rx="3"/><rect x="51" y="158" width="10" height="18" rx="3"/>
+    <rect x="195" y="80" width="10" height="18" rx="3"/><rect x="195" y="119" width="10" height="18" rx="3"/><rect x="195" y="158" width="10" height="18" rx="3"/>
+  </g>
+  <path d="m88 130 27 27 52-55" fill="none" stroke="#8AFF8C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

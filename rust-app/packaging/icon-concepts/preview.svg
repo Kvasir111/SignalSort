@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690"><rect width="1200" height="690" fill="#0D1210"/><g font-family="DejaVu Sans, sans-serif"><text x="40" y="58" fill="#EDF5EF" font-size="30" font-weight="bold">SignalSort · Icon directions</text><text x="40" y="91" fill="#A9BCAD" font-size="17">Three vector concepts, tested at desktop and small sizes.</text><rect x="40" y="125" width="352" height="521" rx="24" fill="#18211B" stroke="#304436"/><svg x="120" y="157" width="192" height="192" viewBox="0 0 256 256">
+  <title id="a-media-stack-title">SignalSort — Media Stack</title>
+  <desc id="a-media-stack-desc">Two overlapping media frames with a play symbol, in bright green on charcoal.</desc>
+  <defs>
+    <linearGradient id="a-media-stack-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="a-media-stack-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#a-media-stack-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="40" y="54" width="148" height="108" rx="20" fill="#275A3B" stroke="#5C9A70" stroke-width="4"/>
+  <rect x="60" y="90" width="156" height="112" rx="22" fill="#08130D" opacity=".55"/>
+  <rect x="64" y="86" width="152" height="112" rx="20" fill="url(#a-media-stack-green)"/>
+  <path d="M125 114v56l44-28z" fill="#10321D" stroke="#10321D" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="64" y="394" fill="#EDF5EF" font-size="23" font-weight="bold">A  Media Stack</text><text x="64" y="424" fill="#A9BCAD" font-size="15">Movies and TV, grouped together.</text><rect x="64" y="463" width="304" height="135" rx="16" fill="#E1EBE3"/><svg x="94.0" y="506.0" width="16" height="16" viewBox="0 0 256 256">
+  <title id="a-media-stack-title">SignalSort — Media Stack</title>
+  <desc id="a-media-stack-desc">Two overlapping media frames with a play symbol, in bright green on charcoal.</desc>
+  <defs>
+    <linearGradient id="a-media-stack-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="a-media-stack-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#a-media-stack-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="40" y="54" width="148" height="108" rx="20" fill="#275A3B" stroke="#5C9A70" stroke-width="4"/>
+  <rect x="60" y="90" width="156" height="112" rx="22" fill="#08130D" opacity=".55"/>
+  <rect x="64" y="86" width="152" height="112" rx="20" fill="url(#a-media-stack-green)"/>
+  <path d="M125 114v56l44-28z" fill="#10321D" stroke="#10321D" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="102" y="566" text-anchor="middle" fill="#263C2E" font-size="13">16 px</text><svg x="173.0" y="502.0" width="24" height="24" viewBox="0 0 256 256">
+  <title id="a-media-stack-title">SignalSort — Media Stack</title>
+  <desc id="a-media-stack-desc">Two overlapping media frames with a play symbol, in bright green on charcoal.</desc>
+  <defs>
+    <linearGradient id="a-media-stack-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="a-media-stack-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#a-media-stack-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="40" y="54" width="148" height="108" rx="20" fill="#275A3B" stroke="#5C9A70" stroke-width="4"/>
+  <rect x="60" y="90" width="156" height="112" rx="22" fill="#08130D" opacity=".55"/>
+  <rect x="64" y="86" width="152" height="112" rx="20" fill="url(#a-media-stack-green)"/>
+  <path d="M125 114v56l44-28z" fill="#10321D" stroke="#10321D" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="185" y="566" text-anchor="middle" fill="#263C2E" font-size="13">24 px</text><svg x="254.0" y="490.0" width="48" height="48" viewBox="0 0 256 256">
+  <title id="a-media-stack-title">SignalSort — Media Stack</title>
+  <desc id="a-media-stack-desc">Two overlapping media frames with a play symbol, in bright green on charcoal.</desc>
+  <defs>
+    <linearGradient id="a-media-stack-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="a-media-stack-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#a-media-stack-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="40" y="54" width="148" height="108" rx="20" fill="#275A3B" stroke="#5C9A70" stroke-width="4"/>
+  <rect x="60" y="90" width="156" height="112" rx="22" fill="#08130D" opacity=".55"/>
+  <rect x="64" y="86" width="152" height="112" rx="20" fill="url(#a-media-stack-green)"/>
+  <path d="M125 114v56l44-28z" fill="#10321D" stroke="#10321D" stroke-width="6" stroke-linejoin="round"/>
+</svg><text x="278" y="566" text-anchor="middle" fill="#263C2E" font-size="13">48 px</text><rect x="424" y="125" width="352" height="521" rx="24" fill="#18211B" stroke="#304436"/><svg x="504" y="157" width="192" height="192" viewBox="0 0 256 256">
+  <title id="b-signal-s-title">SignalSort — Signal S</title>
+  <desc id="b-signal-s-desc">A continuous green S-shaped signal, with no small details or lettering.</desc>
+  <defs>
+    <linearGradient id="b-signal-s-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="b-signal-s-green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#b-signal-s-tile)" stroke="#3A5141" stroke-width="2"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="#08130D" stroke-width="34" stroke-linecap="round" transform="translate(0 5)" opacity=".5"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="url(#b-signal-s-green)" stroke-width="30" stroke-linecap="round"/>
+</svg><text x="448" y="394" fill="#EDF5EF" font-size="23" font-weight="bold">B  Signal S</text><text x="448" y="424" fill="#A9BCAD" font-size="15">A clean, distinctive brand mark.</text><rect x="448" y="463" width="304" height="135" rx="16" fill="#E1EBE3"/><svg x="478.0" y="506.0" width="16" height="16" viewBox="0 0 256 256">
+  <title id="b-signal-s-title">SignalSort — Signal S</title>
+  <desc id="b-signal-s-desc">A continuous green S-shaped signal, with no small details or lettering.</desc>
+  <defs>
+    <linearGradient id="b-signal-s-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="b-signal-s-green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#b-signal-s-tile)" stroke="#3A5141" stroke-width="2"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="#08130D" stroke-width="34" stroke-linecap="round" transform="translate(0 5)" opacity=".5"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="url(#b-signal-s-green)" stroke-width="30" stroke-linecap="round"/>
+</svg><text x="486" y="566" text-anchor="middle" fill="#263C2E" font-size="13">16 px</text><svg x="557.0" y="502.0" width="24" height="24" viewBox="0 0 256 256">
+  <title id="b-signal-s-title">SignalSort — Signal S</title>
+  <desc id="b-signal-s-desc">A continuous green S-shaped signal, with no small details or lettering.</desc>
+  <defs>
+    <linearGradient id="b-signal-s-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="b-signal-s-green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#b-signal-s-tile)" stroke="#3A5141" stroke-width="2"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="#08130D" stroke-width="34" stroke-linecap="round" transform="translate(0 5)" opacity=".5"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="url(#b-signal-s-green)" stroke-width="30" stroke-linecap="round"/>
+</svg><text x="569" y="566" text-anchor="middle" fill="#263C2E" font-size="13">24 px</text><svg x="638.0" y="490.0" width="48" height="48" viewBox="0 0 256 256">
+  <title id="b-signal-s-title">SignalSort — Signal S</title>
+  <desc id="b-signal-s-desc">A continuous green S-shaped signal, with no small details or lettering.</desc>
+  <defs>
+    <linearGradient id="b-signal-s-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="b-signal-s-green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#b-signal-s-tile)" stroke="#3A5141" stroke-width="2"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="#08130D" stroke-width="34" stroke-linecap="round" transform="translate(0 5)" opacity=".5"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="url(#b-signal-s-green)" stroke-width="30" stroke-linecap="round"/>
+</svg><text x="662" y="566" text-anchor="middle" fill="#263C2E" font-size="13">48 px</text><rect x="808" y="125" width="352" height="521" rx="24" fill="#18211B" stroke="#304436"/><svg x="888" y="157" width="192" height="192" viewBox="0 0 256 256">
+  <title id="c-match-frame-title">SignalSort — Match Frame</title>
+  <desc id="c-match-frame-desc">A green film frame with a checkmark, representing media matched and ready.</desc>
+  <defs>
+    <linearGradient id="c-match-frame-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="c-match-frame-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#c-match-frame-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="44" y="58" width="168" height="144" rx="22" fill="url(#c-match-frame-green)"/>
+  <rect x="68" y="76" width="120" height="108" rx="8" fill="#112B1B"/>
+  <g fill="#112B1B">
+    <rect x="51" y="80" width="10" height="18" rx="3"/><rect x="51" y="119" width="10" height="18" rx="3"/><rect x="51" y="158" width="10" height="18" rx="3"/>
+    <rect x="195" y="80" width="10" height="18" rx="3"/><rect x="195" y="119" width="10" height="18" rx="3"/><rect x="195" y="158" width="10" height="18" rx="3"/>
+  </g>
+  <path d="m88 130 27 27 52-55" fill="none" stroke="#8AFF8C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="832" y="394" fill="#EDF5EF" font-size="23" font-weight="bold">C  Match Frame</text><text x="832" y="424" fill="#A9BCAD" font-size="15">Matched media, ready to rename.</text><rect x="832" y="463" width="304" height="135" rx="16" fill="#E1EBE3"/><svg x="862.0" y="506.0" width="16" height="16" viewBox="0 0 256 256">
+  <title id="c-match-frame-title">SignalSort — Match Frame</title>
+  <desc id="c-match-frame-desc">A green film frame with a checkmark, representing media matched and ready.</desc>
+  <defs>
+    <linearGradient id="c-match-frame-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="c-match-frame-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#c-match-frame-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="44" y="58" width="168" height="144" rx="22" fill="url(#c-match-frame-green)"/>
+  <rect x="68" y="76" width="120" height="108" rx="8" fill="#112B1B"/>
+  <g fill="#112B1B">
+    <rect x="51" y="80" width="10" height="18" rx="3"/><rect x="51" y="119" width="10" height="18" rx="3"/><rect x="51" y="158" width="10" height="18" rx="3"/>
+    <rect x="195" y="80" width="10" height="18" rx="3"/><rect x="195" y="119" width="10" height="18" rx="3"/><rect x="195" y="158" width="10" height="18" rx="3"/>
+  </g>
+  <path d="m88 130 27 27 52-55" fill="none" stroke="#8AFF8C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="870" y="566" text-anchor="middle" fill="#263C2E" font-size="13">16 px</text><svg x="941.0" y="502.0" width="24" height="24" viewBox="0 0 256 256">
+  <title id="c-match-frame-title">SignalSort — Match Frame</title>
+  <desc id="c-match-frame-desc">A green film frame with a checkmark, representing media matched and ready.</desc>
+  <defs>
+    <linearGradient id="c-match-frame-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="c-match-frame-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#c-match-frame-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="44" y="58" width="168" height="144" rx="22" fill="url(#c-match-frame-green)"/>
+  <rect x="68" y="76" width="120" height="108" rx="8" fill="#112B1B"/>
+  <g fill="#112B1B">
+    <rect x="51" y="80" width="10" height="18" rx="3"/><rect x="51" y="119" width="10" height="18" rx="3"/><rect x="51" y="158" width="10" height="18" rx="3"/>
+    <rect x="195" y="80" width="10" height="18" rx="3"/><rect x="195" y="119" width="10" height="18" rx="3"/><rect x="195" y="158" width="10" height="18" rx="3"/>
+  </g>
+  <path d="m88 130 27 27 52-55" fill="none" stroke="#8AFF8C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="953" y="566" text-anchor="middle" fill="#263C2E" font-size="13">24 px</text><svg x="1022.0" y="490.0" width="48" height="48" viewBox="0 0 256 256">
+  <title id="c-match-frame-title">SignalSort — Match Frame</title>
+  <desc id="c-match-frame-desc">A green film frame with a checkmark, representing media matched and ready.</desc>
+  <defs>
+    <linearGradient id="c-match-frame-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="c-match-frame-green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#c-match-frame-tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="44" y="58" width="168" height="144" rx="22" fill="url(#c-match-frame-green)"/>
+  <rect x="68" y="76" width="120" height="108" rx="8" fill="#112B1B"/>
+  <g fill="#112B1B">
+    <rect x="51" y="80" width="10" height="18" rx="3"/><rect x="51" y="119" width="10" height="18" rx="3"/><rect x="51" y="158" width="10" height="18" rx="3"/>
+    <rect x="195" y="80" width="10" height="18" rx="3"/><rect x="195" y="119" width="10" height="18" rx="3"/><rect x="195" y="158" width="10" height="18" rx="3"/>
+  </g>
+  <path d="m88 130 27 27 52-55" fill="none" stroke="#8AFF8C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="1046" y="566" text-anchor="middle" fill="#263C2E" font-size="13">48 px</text></g></svg>

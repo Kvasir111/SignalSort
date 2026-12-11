@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">SignalSort — Signal S</title>
+  <desc id="desc">A continuous green S-shaped signal, with no small details or lettering.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#tile)" stroke="#3A5141" stroke-width="2"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="#08130D" stroke-width="34" stroke-linecap="round" transform="translate(0 5)" opacity=".5"/>
+  <path d="M176 64h-65c-24 0-41 13-41 32s16 30 40 32l36 4c24 2 40 13 40 32s-17 32-41 32H80" fill="none" stroke="url(#green)" stroke-width="30" stroke-linecap="round"/>
+</svg>

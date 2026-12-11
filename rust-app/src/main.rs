@@ -1,6 +1,8 @@
 mod app;
 mod core;
+mod desktop;
 mod diagnostics;
+mod filename_diff;
 mod providers;
 mod settings;
 mod theme;
@@ -44,11 +46,24 @@ fn main() -> Result<()> {
     } else {
         settings::Paths::user()?
     };
+    let smoke_size = if smoke {
+        std::env::var("SIGNALSORT_SMOKE_SIZE")
+            .ok()
+            .and_then(|value| {
+                let (width, height) = value.split_once('x')?;
+                Some([width.parse::<f32>().ok()?, height.parse::<f32>().ok()?])
+            })
+            .filter(|size| size.iter().all(|v| v.is_finite() && *v >= 300.0))
+    } else {
+        None
+    };
     let native = eframe::NativeOptions {
         viewport: eframe::egui::ViewportBuilder::default()
-            .with_inner_size([1280.0, 820.0])
+            .with_inner_size(smoke_size.unwrap_or([1280.0, 820.0]))
             .with_min_inner_size([950.0, 680.0])
-            .with_title("SignalSort"),
+            .with_title("SignalSort")
+            .with_app_id("org.localtools.SignalSort")
+            .with_icon(app_icon()?),
         renderer: eframe::Renderer::Glow,
         ..Default::default()
     };
@@ -62,7 +77,22 @@ fn main() -> Result<()> {
     Ok(())
 }
 
+fn app_icon() -> Result<eframe::egui::IconData> {
+    let image = image::load_from_memory_with_format(
+        include_bytes!("../packaging/signalsort.png"),
+        image::ImageFormat::Png,
+    )?
+    .into_rgba8();
+    let (width, height) = image.dimensions();
+    Ok(eframe::egui::IconData {
+        rgba: image.into_raw(),
+        width,
+        height,
+    })
+}
+
 fn smoke_test() -> Result<()> {
+    app_icon()?;
     use core::{Store, scan};
     let temp = tempfile::tempdir()?;
     let file = temp.path().join("Sample.S01E01.mkv");
@@ -90,6 +120,7 @@ fn smoke_test() -> Result<()> {
     };
     paths.save(&settings::Settings {
         tmdb_token: "test-token".into(),
+        ..settings::Settings::default()
     })?;
     anyhow::ensure!(paths.load()?.tmdb_token == "test-token", "Settings failed");
     println!(

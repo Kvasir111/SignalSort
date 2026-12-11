@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">SignalSort — Media Stack</title>
+  <desc id="desc">Two overlapping media frames with a play symbol, in bright green on charcoal.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D3026"/><stop offset="1" stop-color="#0C1510"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#8AFF8C"/><stop offset="1" stop-color="#22E66D"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="url(#tile)" stroke="#3A5141" stroke-width="2"/>
+  <rect x="40" y="54" width="148" height="108" rx="20" fill="#275A3B" stroke="#5C9A70" stroke-width="4"/>
+  <rect x="60" y="90" width="156" height="112" rx="22" fill="#08130D" opacity=".55"/>
+  <rect x="64" y="86" width="152" height="112" rx="20" fill="url(#green)"/>
+  <path d="M125 114v56l44-28z" fill="#10321D" stroke="#10321D" stroke-width="6" stroke-linejoin="round"/>
+</svg>

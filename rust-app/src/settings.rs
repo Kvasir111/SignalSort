@@ -1,12 +1,48 @@
 use crate::core::{Store, atomic_json};
-use anyhow::{Context, Result};
+use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::{fs, path::PathBuf};
 
-#[derive(Default, Clone, Serialize, Deserialize)]
+#[derive(Default, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Settings {
     #[serde(default)]
     pub tmdb_token: String,
+    #[serde(default)]
+    pub locations: Vec<MediaLocation>,
+    #[serde(default)]
+    pub last_location: Option<String>,
+}
+
+#[derive(Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct MediaLocation {
+    pub id: String,
+    pub name: String,
+    pub path: String,
+    #[serde(default = "include_subfolders")]
+    pub recursive: bool,
+}
+fn include_subfolders() -> bool {
+    true
+}
+impl MediaLocation {
+    pub fn validate(&self) -> Result<()> {
+        ensure!(
+            !self.name.trim().is_empty(),
+            "Give the media location a name"
+        );
+        ensure!(
+            !self.path.trim().is_empty(),
+            "Choose or enter a folder path"
+        );
+        ensure!(
+            std::path::Path::new(&self.path).is_absolute()
+                || self.path == "~"
+                || self.path.starts_with("~/"),
+            "Use an absolute folder path or ~/path. Mount network shares first, then choose their mounted folder; Windows also supports UNC paths."
+        );
+        // Do not contact the filesystem here: disconnected shares must remain saveable.
+        Ok(())
+    }
 }
 #[derive(Clone)]
 pub struct Paths {
@@ -43,13 +79,39 @@ impl Paths {
         Ok(Settings::default())
     }
     pub fn save(&self, settings: &Settings) -> Result<()> {
-        atomic_json(&self.settings, settings).context("Could not save your token")
+        atomic_json(&self.settings, settings).context("Could not save your settings")
     }
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn old_settings_and_offline_locations_remain_compatible() {
+        let old: Settings = serde_json::from_str(r#"{"tmdb_token":"existing-token"}"#).unwrap();
+        assert_eq!(old.tmdb_token, "existing-token");
+        assert!(old.locations.is_empty() && old.last_location.is_none());
+        let location: MediaLocation =
+            serde_json::from_str(r#"{"id":"nas","name":"NAS TV","path":"/mnt/offline-share/TV"}"#)
+                .unwrap();
+        assert!(location.recursive);
+        assert!(location.validate().is_ok());
+        let mut relative = location.clone();
+        relative.path = "relative/folder".into();
+        assert!(relative.validate().is_err());
+        relative.path = "smb://user:password@nas/TV".into();
+        assert!(relative.validate().is_err());
+        relative.path = "~/Videos".into();
+        assert!(relative.validate().is_ok());
+        let settings = Settings {
+            locations: vec![location],
+            last_location: Some("nas".into()),
+            ..old
+        };
+        let encoded = serde_json::to_vec(&settings).unwrap();
+        let decoded: Settings = serde_json::from_slice(&encoded).unwrap();
+        assert!(settings == decoded);
+    }
     #[test]
     fn persistent_private_settings_and_one_time_import() {
         let temp = tempfile::tempdir().unwrap();
@@ -64,6 +126,7 @@ mod tests {
             &paths.legacy_settings,
             &Settings {
                 tmdb_token: "imported-token".into(),
+                ..Settings::default()
             },
         )
         .unwrap();
